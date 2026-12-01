@@ -1,0 +1,15 @@
+{
+  // 未検出時の検索間隔（250 / 500 / 1000）
+  "DetectionIntervalMs": 250,
+  // 検出確定後の解析間隔。負荷が高い場合は1000、漏れが多い場合は500や250。
+  "TrackingIntervalMs": 1000,
+  // 検出確定後に再確認できる過去の長さ。5秒の解析窓に加算される。
+  "BacktrackSeconds": 10,
+  // 一時的に検出が失敗しても位置の予測を保持する時間（秒）。無条件で除去はしない。
+  "TrackingHoldSeconds": 1.0,
+  // 生音声コンソールの既定遅延。OBSではフィルターの遅延設定を優先する。
+  "LiveDelaySeconds": 20,
+  // 局所一致と1秒単位の裏付けの閾値。下げるほど誤除去の危険が増す。
+  "LocalMatchThreshold": 0.075,
+  "SupportMatchThreshold": 0.12
+}
