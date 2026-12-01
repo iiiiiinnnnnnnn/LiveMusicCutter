@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.VC.db
+
+# Build artifacts
+/artifacts/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/build/
+
+# Training data
+/Music/*
+!/Music/.gitkeep
+
+/Effects/*
+!/Effects/.gitkeep
+
+# Trained models
+/Models/*
+!/Models/.gitkeep
+
+# Audio and video
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.mp4
+*.mkv
+*.lmc
+*_weights.dat
+
+# Logs and archives
+*.log
+*.zip
+*.tmp
